@@ -132,21 +132,21 @@ summary, and the emergency contact, and the optional fields feed the evening's a
 
 The media release is the only consent document. There is **no separate liability waiver**: a waiver
 template circulates among host churches, but this church does not use one, so the form asks for one
-acceptance and the spec must not grow a second.
+media release acceptance and the spec must not grow a second.
 
 | Field | Type | Required | Applies to | Rule |
 | --- | --- | --- | --- | --- |
 | Media release text | Display only | — | Once per submission | The full Tim Tebow Foundation wording, supplied by the Event staff, versioned by Event year. A version in use is never edited. |
-| Acceptance | Checkbox with grant statement | Required | Once per submission | "I have read the above media release and hereby grant permission for such photographs and videos during Night to Shine {Event year}." |
+| Media release acceptance | Checkbox with grant statement | Required | Once per submission | "I have read the above media release and hereby grant permission for such photographs and videos during Night to Shine {Event year}." |
 | Signature | Short text: typed full name | Required | Once per submission | The typed name is the signature; no drawn signature. |
 | Parent or guardian authority | Checkbox | Required | Once per submission, Parent or guardian only | "I am the Guest's parent or legal guardian, or I am authorised to sign on the Guest's behalf." |
 | Signer relationship | System-recorded | — | Once per submission | Self / Parent or guardian / Care agency guardianship, derived from the mode. Not asked. |
 | Accepted at | System-recorded timestamp | — | Once per submission | |
-| Document version | System-recorded | — | Once per submission | The media release version shown when the acceptance was given. |
+| Document version | System-recorded | — | Once per submission | The media release version shown when the media release acceptance was given. |
 
-A Care agency submission has **one** acceptance covering every Guest in that submission, signed by the
-coordinator once at the end of the form. Self and Parent or guardian submissions have one Guest, so
-their single acceptance is that Guest's consent.
+A Care agency submission has **one** media release acceptance covering every Guest in that submission,
+signed by the coordinator once at the end of the form. Self and Parent or guardian submissions have one
+Guest, so their single media release acceptance is that Guest's consent.
 
 ## Branching rules
 
@@ -176,14 +176,15 @@ their single acceptance is that Guest's consent.
 
 ## Consent and staff editing
 
-- An acceptance is **never edited**. A wrong signer or a missing signature is fixed by adding a new
-  acceptance, not by overwriting one. The re-signature flow is
+- A media release acceptance is **never edited**. A wrong signer or a missing signature is fixed by
+  adding a new media release acceptance, not by overwriting one. The re-signature flow is
   [Media-release re-signature without re-registering](https://github.com/misterbastean/nts-registration/issues/16).
-- An acceptance records the signer relationship it was given under. Correcting the registration mode
-  later does not rewrite that relationship.
+- A media release acceptance records the signer relationship it was given under. Correcting the
+  registration mode later does not rewrite that relationship.
 - Staff may edit every other answer field after submission, with no change log. The one blocked edit:
   changing a Self-mode Guest's date of birth to under 18, because the Guest signed as an adult and the
-  acceptance's authority no longer holds. Staff fix it through the re-signature flow once that exists.
+  media release acceptance's authority no longer holds. Staff fix it through the re-signature flow once
+  that exists.
 
 ## Not decided here
 

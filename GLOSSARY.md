@@ -35,12 +35,12 @@ _Avoid_: submission type, registration type
 The Tim Tebow Foundation consent document by which a participant grants the Foundation and the church permission to record and use their likeness, voice, and biographical information. Reissued with new wording each year. The only consent document the portal captures; there is no liability waiver.
 _Avoid_: photo consent, photo release, waiver
 
-**Acceptance**:
-A record that a person agreed to a specific version of the media release, naming the signer, their relationship to the Guest, and when. Never edited; a correction or a later signature adds another acceptance.
-_Avoid_: consent form, signature
+**Media release acceptance**:
+A record that a person agreed to a specific version of the media release, naming the signer, their relationship to the Guest, and when. Never edited; a correction or a later signature adds another media release acceptance.
+_Avoid_: acceptance (unqualified), consent form, consent record, signature
 
 **Document version**:
-A year-labelled snapshot of the media release wording. Every acceptance cites the version that was on screen when it was signed.
+A year-labelled snapshot of the media release wording. Every media release acceptance cites the version that was on screen when it was signed.
 _Avoid_: form revision
 
 **Volunteer**:
