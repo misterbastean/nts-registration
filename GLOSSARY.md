@@ -13,11 +13,35 @@ A person attending the Event who registers to attend. Aged 14 or older and livin
 _Avoid_: attendee, registrant, honoree. Note that the Tim Tebow Foundation's own public term is "honored guest"; the product and this glossary say Guest, and the TTF phrasing belongs in copy, not in identifiers.
 
 **Care agency**:
-An organization that registers Guests as a group. Staff-maintained record with name, contact, and address; chosen from a list at registration. A registrant choosing "Other" supplies the agency's details for staff follow-up.
+An organization that registers Guests as a group. Staff-maintained record with name, contact, and address; chosen from a list at registration. A registrant choosing "Other" supplies the agency's details for staff follow-up. Holds guardianship of the Guests it registers, so its coordinator signs the media release on their behalf.
 _Avoid_: organization, group home
 
 **Agency coordinator**:
 The Care agency person registering Guests on the agency's behalf. Registers several Guests in one sitting; has no account.
+
+**Caretaker**:
+The adult who accompanies a Guest to the Event. A Self or Parent or guardian registration records the caretaker; a Care agency's Guests are accompanied by the agency's own caretakers.
+_Avoid_: caregiver, chaperone
+
+**Parent or guardian**:
+The person who completes a Guest's registration on the Guest's behalf and signs the media release. May be the Guest's parent, legal guardian, or someone otherwise authorised to sign; for an adult Guest they attest to that authority.
+_Avoid_: caretaker, submitter
+
+**Registration mode**:
+Who completes a Guest's registration: the Guest (Self), the Guest's parent or guardian, or an Agency coordinator. The mode fixes who may sign the media release.
+_Avoid_: submission type, registration type
+
+**Media release**:
+The Tim Tebow Foundation consent document by which a participant grants the Foundation and the church permission to record and use their likeness, voice, and biographical information. Reissued with new wording each year. The only consent document the portal captures; there is no liability waiver.
+_Avoid_: photo consent, photo release, waiver
+
+**Acceptance**:
+A record that a person agreed to a specific version of the media release, naming the signer, their relationship to the Guest, and when. Never edited; a correction or a later signature adds another acceptance.
+_Avoid_: consent form, signature
+
+**Document version**:
+A year-labelled snapshot of the media release wording. Every acceptance cites the version that was on screen when it was signed.
+_Avoid_: form revision
 
 **Volunteer**:
 A person registering to serve at the Event. Moves `submitted` → `pending background check` → `confirmed`. A Volunteer is never waitlisted; the red carpet role is uncapped, so there is always somewhere to place one.
