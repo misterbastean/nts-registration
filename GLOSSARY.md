@@ -10,7 +10,7 @@ _Avoid_: edition, season
 
 **Guest**:
 A person attending the Event who registers to attend. Aged 14 or older and living with a disability; the Tim Tebow Foundation publishes no other eligibility criteria. Auto-confirmed while the Event's guest cap has room; a Guest registering after the cap is reached is waitlisted, in submission order. Staff may override the cap.
-_Avoid_: attendee, registrant, honoree. Note that the Tim Tebow Foundation's own public term is "honored guest"; the product and this glossary say Guest, and the TFF phrasing belongs in copy, not in identifiers.
+_Avoid_: attendee, registrant, honoree. Note that the Tim Tebow Foundation's own public term is "honored guest"; the product and this glossary say Guest, and the TTF phrasing belongs in copy, not in identifiers.
 
 **Care agency**:
 An organization that registers Guests as a group. Staff-maintained record with name, contact, and address; chosen from a list at registration. A registrant choosing "Other" supplies the agency's details for staff follow-up.
