@@ -31,6 +31,10 @@ _Avoid_: caretaker, submitter
 Who completes a Guest's registration: the Guest (Self), the Guest's parent or guardian, or an Agency coordinator. The mode fixes who may sign the media release.
 _Avoid_: submission type, registration type
 
+**Submission**:
+One completion of a public form: one Guest in the Self and Parent or guardian modes, one or more in the Care agency mode. A Submission is the unit that carries the media release acceptance, and an Agency's Submission is confirmed or waitlisted as a whole.
+_Avoid_: registration (unqualified), entry
+
 **Media release**:
 The Tim Tebow Foundation consent document by which a participant grants the Foundation and the church permission to record and use their likeness, voice, and biographical information. Reissued with new wording each year. The only consent document the portal captures; there is no liability waiver.
 _Avoid_: photo consent, photo release, waiver
@@ -48,7 +52,7 @@ A year-labelled snapshot of the media release wording. Every media release accep
 _Avoid_: form revision
 
 **Volunteer**:
-A person registering to serve at the Event. Moves `submitted` → `pending` → `confirmed`, where `pending` names what is still outstanding — a background check for an adult, a guardian signature for a minor — and a failed check lands on `not cleared`. A Volunteer is never waitlisted; Red Carpet is uncapped, so there is always somewhere to place one.
+A person registering to serve at the Event. Moves `submitted` → `pending` → `confirmed`, where `pending` names what is still outstanding — a background check for an adult, a guardian signature for a minor — and a failed check lands on `not cleared`, which a new check can undo. A Volunteer who drops out is `withdrawn` and may rejoin at any of those states if they return. A Volunteer is never waitlisted; Red Carpet is uncapped, so there is always somewhere to place one.
 _Avoid_: worker, helper
 
 **Background check**:
@@ -67,7 +71,7 @@ _Avoid_: role list, job board
 A Role a Volunteer ticks during registration. Interest never reserves a slot and never consumes capacity.
 
 **Role assignment**:
-Staff pairing a confirmed Volunteer with a Role. An assignment consumes one slot of that Role's cap; once the cap is reached the Role shows as disabled on the registration form.
+Staff pairing a Volunteer with a Role. An assignment consumes one slot of that Role's cap from the moment it is made, whatever state the Volunteer is in, and is released when they are withdrawn or not cleared; Staff may also unassign by hand. A Volunteer may hold several Roles. Once a Role's cap is reached it shows as disabled on the registration form.
 _Avoid_: placement
 
 **Serving window**:
@@ -84,13 +88,24 @@ The uncapped Volunteer Role. It never fills, which is why no Volunteer is ever t
 A Volunteer's request to buy an Event t-shirt at the price Staff set for that Event. Recorded at registration; payment is collected outside the portal.
 
 **Guest cap**:
-The maximum number of confirmed Guests for an Event. Staff-configured and staff-overridable.
+The maximum number of confirmed Guests for an Event, staff-configured and staff-overridable. It gates automatic confirmation at submission only: Staff may confirm past it, and a lowered cap never sends a Guest back to the waitlist.
 
 **Waitlist**:
-The ordered list of Guests who registered after the Guest cap was reached. Applies to Guests only.
+The ordered list of waitlisted Guests, oldest Submission first. The order tells Staff who has waited longest; it is guidance, not a queue that serves itself. Applies to Guests only.
+
+**Promotion**:
+Moving a waitlisted Guest to confirmed. Always a Staff action, one Guest at a time, and allowed past the Guest cap.
+_Avoid_: auto-promotion, next in line
+
+**Withdrawal**:
+A Guest's or Volunteer's exit from the Event, recorded on their record. A withdrawn Guest stops consuming a seat; a withdrawn Volunteer releases every Role assignment and may be reinstated by Staff if they return.
+_Avoid_: cancellation, dropout
 
 **Staff**:
 A church user with an account. Two kinds: **admin** (Event setup, caps and Roles, registration open/close, staff accounts) and **coordinator** (review, confirm, assign Roles, pair Buddies, export reports).
+
+**Staff action**:
+A change to a Guest's or Volunteer's state made by a Staff member, recorded with who made it, when, and an optional note saying why. The automatic confirmation or waitlisting at submission is recorded the same way, without a Staff member, so a Staff decision is always distinguishable from the cap.
 
 **Registration open/close**:
 A manual, per-Event staff action. Nothing opens or closes on a timer.
